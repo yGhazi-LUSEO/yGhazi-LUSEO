@@ -42,4 +42,4 @@ Je m’intéresse à la **data science**, au **machine learning**, et à l’**o
 
 ### 📫 Me contacter
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yahya%20GHAZI-blue?logo=linkedin)](https://www.linkedin.com/in/yahya-ghazi)
-[![Email](https://img.shields.io/badge/Email-yahya.ghazi%40luseo.com-red?logo=gmail)](mailto:yahya.ghazi@luseo.com)
+[![Email](https://img.shields.io/badge/Email-yghazi%40luseogroup.com-red?logo=gmail)](mailto:yghazi@luseogroup.com)
